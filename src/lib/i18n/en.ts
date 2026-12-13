@@ -1,0 +1,231 @@
+import type { Dictionary } from './ka';
+
+const en: Dictionary = {
+  meta: {
+    siteName: 'MAGNOLIA — Premium Soft Furniture',
+    defaultTitle: 'MAGNOLIA | Luxury Sofas, Corner Sectionals & Armchairs in Georgia',
+    defaultDescription:
+      'MAGNOLIA crafts modern soft furniture in Georgia. Explore bouclé sofas, L-shaped corner sectionals, and armchairs with free delivery across Tbilisi.',
+  },
+  nav: {
+    home: 'Home',
+    collection: 'Collection',
+    sofas: 'Sofas',
+    about: 'About',
+    contact: 'Contact',
+    faq: 'FAQ',
+    callUs: 'Call Us',
+  },
+  home: {
+    exploreCollection: 'Explore Collection',
+    consultUs: 'WhatsApp Consultation',
+    featuredTitle: 'Curated Collections',
+    featuredSubtitle: 'Architectural silhouettes designed for serene contemporary living',
+    bestsellersTitle: 'Signature Pieces',
+    bestsellersSubtitle: 'Our most requested sofas and corner sectionals',
+    viewAll: 'View All',
+    whyTitle: 'Why Choose MAGNOLIA',
+    whySubtitle: 'Craftsmanship you notice from the very first touch',
+    whyItems: [
+      {
+        title: 'Curated Textiles',
+        desc: 'Tactile Italian bouclé, soft chenille, and easy-clean performance fabrics.',
+      },
+      {
+        title: 'Tailored to Your Space',
+        desc: 'Flexible colors, fabrics, and configurations matched to your interior.',
+      },
+      {
+        title: 'Free Tbilisi Delivery',
+        desc: 'Complimentary white-glove delivery in Tbilisi; transparent regional rates.',
+      },
+      {
+        title: 'Enduring Structure',
+        desc: 'Kiln-dried solid framing paired with high-resilience orthopedic cushioning.',
+      },
+    ],
+    deliveryTitle: 'Delivery & Care',
+    deliverySubtitle: 'Reliable furniture transportation across Georgia',
+    tbilisiBadge: 'Tbilisi — Free Delivery',
+    regionsBadge: 'Outside Tbilisi — Paid',
+    testimonialsTitle: 'Client Impressions',
+    testimonialsNotice: 'Placeholder reviews — genuine customer testimonials will be added once verified',
+    testimonials: [
+      {
+        author: '[Customer Name — Placeholder]',
+        city: 'Tbilisi',
+        text: '[Verified customer review regarding sofa comfort and delivery experience will appear here.]',
+      },
+      {
+        author: '[Customer Name — Placeholder]',
+        city: 'Tbilisi',
+        text: '[Verified customer review regarding fabric quality and craftsmanship will appear here.]',
+      },
+      {
+        author: '[Customer Name — Placeholder]',
+        city: 'Batumi',
+        text: '[Verified customer review regarding regional delivery will appear here.]',
+      },
+    ],
+    socialTitle: 'MAGNOLIA on Social',
+    socialSubtitle: 'Discover new arrivals, fabric swatches, and interior inspiration on Instagram & Facebook',
+    followInstagram: 'Follow on Instagram',
+    followFacebook: 'Visit Facebook',
+  },
+  catalog: {
+    collectionTitle: 'Furniture Collection',
+    collectionSubtitle: 'Explore the complete MAGNOLIA soft furniture catalog',
+    searchPlaceholder: 'Search by model or description...',
+    allCategories: 'All Categories',
+    sortLabel: 'Sort by',
+    sortFeatured: 'Featured',
+    sortNewest: 'Newest',
+    sortPriceAsc: 'Price: Low to High',
+    sortPriceDesc: 'Price: High to Low',
+    noResults: 'No furniture pieces matched your current filter.',
+    resetFilters: 'Reset Filters',
+    sampleNote: 'Displayed prices and dimensions are sample placeholders editable from the Admin Dashboard.',
+    dimensionsLabel: 'Dimensions',
+    priceLabel: 'Price',
+    sampleBadge: 'Sample',
+    viewDetails: 'View Details',
+    inquireNow: 'Inquire',
+    availability: {
+      in_stock: 'In Stock',
+      made_to_order: 'Made to Order',
+      out_of_stock: 'Currently Unavailable',
+    },
+  },
+  product: {
+    breadcrumbsHome: 'Home',
+    breadcrumbsCollection: 'Collection',
+    dimensions: 'Dimensions',
+    fabrics: 'Available Fabrics',
+    colors: 'Available Colors',
+    availability: 'Availability',
+    deliveryInfo: 'Free delivery in Tbilisi • Paid delivery outside Tbilisi',
+    inquireButton: 'Request Consultation',
+    whatsappButton: 'Message on WhatsApp',
+    callButton: 'Call +995 593 13 81 32',
+    relatedTitle: 'Related Pieces',
+    samplePriceHint: '* Sample price and dimensions — final pricing depends on selected fabric and configuration.',
+  },
+  about: {
+    eyebrow: 'About MAGNOLIA',
+    title: 'Quiet Luxury, Crafted for Everyday Living',
+    lead: 'MAGNOLIA is a Georgian soft furniture brand dedicated to warm minimalism, enduring structural quality, and effortless comfort.',
+    pillarsTitle: 'Our Principles',
+    pillars: [
+      {
+        title: 'Detail-Driven Quality',
+        desc: 'Every stitch, piping line, and frame joint is inspected to meet lasting standards.',
+      },
+      {
+        title: 'Balanced Proportions',
+        desc: 'Generous seating engineered to feel inviting in both city apartments and spacious homes.',
+      },
+      {
+        title: 'Personal Guidance',
+        desc: 'Direct consultation on fabric textures, color palettes, and layout orientation.',
+      },
+    ],
+  },
+  contact: {
+    eyebrow: 'Contact',
+    title: 'Get in Touch',
+    subtitle: 'Have questions about dimensions, fabrics, or custom orders? Reach out directly.',
+    formTitle: 'Send an Inquiry',
+    nameLabel: 'Your Name',
+    namePlaceholder: 'e.g. Nino Giorgadze',
+    phoneLabel: 'Phone Number',
+    phonePlaceholder: '+995 5XX XX XX XX',
+    interestLabel: 'Product Interest',
+    interestGeneral: 'General Consultation',
+    messageLabel: 'Message',
+    messagePlaceholder: 'Share preferred dimensions, colors, or questions...',
+    submitButton: 'Submit Inquiry',
+    submitting: 'Sending...',
+    successMessage: 'Thank you! Your inquiry has been received. We will contact you shortly.',
+    errorMessage: 'Please check your details and try again.',
+    directTitle: 'Direct Contact',
+    phoneTitle: 'Phone',
+    whatsappTitle: 'WhatsApp',
+    whatsappAction: 'Chat on WhatsApp',
+    deliveryTitle: 'Delivery',
+    showroomTitle: 'Showroom',
+    socialTitle: 'Social Media',
+  },
+  faq: {
+    title: 'Frequently Asked Questions',
+    subtitle: 'Everything you need to know about delivery, fabrics, and ordering',
+    items: [
+      {
+        q: 'How does delivery work in Tbilisi and other regions?',
+        a: 'Transportation within Tbilisi is completely free. Delivery outside Tbilisi is paid and calculated based on destination distance.',
+      },
+      {
+        q: 'Can I customize the fabric and color?',
+        a: 'Yes. Most MAGNOLIA models can be upholstered in your choice of bouclé, chenille, velvet, or easy-clean woven fabrics.',
+      },
+      {
+        q: 'Do you accept custom dimension requests?',
+        a: 'Yes, please call +995 593 13 81 32 or submit the contact form to discuss custom sizing and corner orientation.',
+      },
+      {
+        q: 'What is the lead time for in-stock vs. made-to-order pieces?',
+        a: 'In-stock pieces in Tbilisi are delivered promptly by arrangement. Custom-order timelines are confirmed during consultation.',
+      },
+    ],
+  },
+  legal: {
+    privacyTitle: 'Privacy Policy',
+    privacyUpdated: 'Last updated: 2026',
+    privacySections: [
+      {
+        heading: '1. Information We Collect',
+        body: 'When you submit an inquiry form, we collect only the name, phone number, and message you provide so we can respond to your request.',
+      },
+      {
+        heading: '2. How We Use Your Information',
+        body: 'Your contact details are used strictly for product consultation, order coordination, and delivery arrangements. We never sell or share your data for third-party marketing.',
+      },
+      {
+        heading: '3. Cookies & Analytics',
+        body: 'We use essential cookies to remember your language preference and optional analytics cookies only with your consent.',
+      },
+    ],
+    termsTitle: 'Terms and Conditions',
+    termsUpdated: 'Last updated: 2026',
+    termsSections: [
+      {
+        heading: '1. Overview',
+        body: 'Models and descriptions presented on this website serve for catalog browsing and consultation requests.',
+      },
+      {
+        heading: '2. Pricing & Specifications',
+        body: 'Sample prices and dimensions displayed on the site may vary depending on chosen upholstery and configuration. Final details are confirmed prior to order.',
+      },
+      {
+        heading: '3. Delivery Terms',
+        body: 'Delivery inside Tbilisi is complimentary. Transportation outside Tbilisi is billed according to distance.',
+      },
+    ],
+  },
+  footer: {
+    tagline: 'Premium soft furniture in Georgia — sculpted comfort for modern homes.',
+    navigation: 'Navigation',
+    categories: 'Categories',
+    contactTitle: 'Contact',
+    deliveryBadge: 'Free Delivery in Tbilisi',
+    rights: 'All rights reserved.',
+    privacy: 'Privacy Policy',
+    terms: 'Terms & Conditions',
+  },
+  cookie: {
+    text: 'We use cookies to remember your language and improve site performance.',
+    accept: 'Accept',
+    decline: 'Decline',
+  },
+};
+
+export default en;
