@@ -1,0 +1,10 @@
+[build]
+  command = "bun run build"
+  # Nitro's Netlify preset writes static assets to dist/ and the SSR handler
+  # to .netlify/functions-internal (picked up automatically by Netlify).
+  publish = "dist"
+
+[build.environment]
+  # Build the server for Netlify Functions instead of the Cloudflare default.
+  NITRO_PRESET = "netlify"
+  NODE_VERSION = "22"
