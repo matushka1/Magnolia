@@ -47,9 +47,46 @@ function isH3SwallowedErrorBody(body: string): boolean {
 // Hosting compresses every response at the edge. Never compress a body (gzip, brotli,
 // CompressionStream) or set content-encoding here or in a server route: the body gets encoded
 // twice and renders garbled.
+// Images uploaded in Lovable are referenced as /__l5e/assets-v1/... and only exist on
+// Lovable's hosting. When the site runs elsewhere (e.g. Netlify), forward those requests
+// to the Lovable project domain. Asset URLs are unique per upload, so cache them for a long time.
+const LOVABLE_ASSET_ORIGIN = "https://ff087547-4e73-4d9e-b2d9-97a6558c78a3.lovableproject.com";
+const LOVABLE_ASSET_PREFIX = "/__l5e/";
+
+async function proxyLovableAsset(request: Request): Promise<Response | undefined> {
+  const url = new URL(request.url);
+  if (!url.pathname.startsWith(LOVABLE_ASSET_PREFIX)) return undefined;
+  if (url.hostname.endsWith(".lovableproject.com") || url.hostname.endsWith(".lovable.app")) {
+    return undefined;
+  }
+  if (request.method !== "GET" && request.method !== "HEAD") {
+    return new Response("Method Not Allowed", { status: 405 });
+  }
+
+  const upstream = await fetch(LOVABLE_ASSET_ORIGIN + url.pathname + url.search, {
+    method: request.method,
+  });
+  if (!upstream.ok) {
+    return new Response("Not Found", { status: upstream.status === 404 ? 404 : 502 });
+  }
+
+  const headers = new Headers();
+  const contentType = upstream.headers.get("content-type");
+  if (contentType) headers.set("content-type", contentType);
+  headers.set("cache-control", "public, max-age=31536000, immutable");
+  headers.set("netlify-cdn-cache-control", "public, max-age=31536000, immutable, durable");
+  return new Response(request.method === "HEAD" ? null : await upstream.arrayBuffer(), {
+    status: 200,
+    headers,
+  });
+}
+
 export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
     try {
+      const assetResponse = await proxyLovableAsset(request);
+      if (assetResponse) return assetResponse;
+
       const handler = await getServerEntry();
       const response = await handler.fetch(request, env, ctx);
       return await normalizeCatastrophicSsrResponse(response);
